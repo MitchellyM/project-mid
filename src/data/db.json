@@ -1,0 +1,23 @@
+{
+  "profile": {
+    "name": "Mitchelly Masengi",
+    "title": "Mahasiswa Informatika",
+    "about": "Saya adalah mahasiswa yang antusias dalam pengembangan web dan teknologi modern.",
+    "photo": "/profile.jpg"
+  },
+  "experience": [
+    {
+      "year": "2023",
+      "role": "Frontend Developer Intern",
+      "company": "Tech Studio",
+      "desc": "Mengembangkan antarmuka pengguna dengan React dan Tailwind CSS."
+    }
+  ],
+  "education": [
+    {
+      "year": "2025",
+      "degree": "Sarjana Informatika",
+      "school": "Universitas Klabat"
+    }
+  ]
+}
